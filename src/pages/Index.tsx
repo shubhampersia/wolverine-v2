@@ -7,6 +7,8 @@ import heroImg from "@/assets/hero-factory.jpg";
 import aboutImg from "@/assets/about-facility.jpg";
 
 const clients = [
+  "/logos/01.jpg",
+  "/logos/02.png",
   "/logos/1.png",
   "/logos/2.png",
   "/logos/3.png",
@@ -255,7 +257,7 @@ const Index = () => {
                   Operations are performed to meet specified geometries and
                   tolerance requirements.
                 </p>
-                <Link to="/services" className="btn-primary">
+                <Link to="/capabilities" className="btn-primary">
                   Learn More <ArrowRight size={16} />
                 </Link>
               </FadeIn>
@@ -320,7 +322,7 @@ const Index = () => {
       <section className="section-breath pt-6 pb-16">
         <div className="max-w-7xl mx-auto px-6">
           <FadeIn>
-            <h2 className="heading-section mb-12">Our Services</h2>
+            <h2 className="heading-section mb-12">Our Capabilities</h2>
           </FadeIn>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -341,7 +343,7 @@ const Index = () => {
                     {service.desc}
                   </p>
                   <Link
-                    to="/services"
+                    to="/capabilities"
                     className="inline-flex items-center gap-1.5 text-sm font-medium text-primary hover:gap-2.5 transition-all"
                   >
                     Learn More <ArrowRight size={14} />

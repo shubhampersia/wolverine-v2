@@ -24,7 +24,7 @@ const Navbar = () => {
   const closeTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
 
   const isManufacturerPage = manufacturerLinks.some((link) => location.pathname === link.path);
-  const isServicesActive = location.pathname === "/services" || isManufacturerPage;
+  const isServicesActive = location.pathname === "/capabilities" || location.pathname === "/services" || isManufacturerPage;
 
   const clearCloseTimer = () => {
     if (closeTimer.current) {
@@ -106,7 +106,7 @@ const Navbar = () => {
             />
           </Link>
 
-          {/* Services link + dropdown trigger */}
+          {/* Capabilities link + dropdown trigger */}
           <div
             className="relative"
             ref={navRef}
@@ -118,10 +118,10 @@ const Navbar = () => {
                 isServicesActive ? "text-gray-900" : "text-gray-600 hover:text-gray-900"
               }`}
             >
-              <Link to="/services">Services</Link>
+              <Link to="/capabilities">Capabilities</Link>
               <button
                 type="button"
-                aria-label="Toggle services dropdown"
+                aria-label="Toggle capabilities dropdown"
                 aria-expanded={servicesOpen}
                 onClick={() => {
                   clearCloseTimer();
@@ -220,19 +220,19 @@ const Navbar = () => {
             About Us
           </Link>
 
-          {/* Services (expandable) */}
+          {/* Capabilities (expandable) */}
           <div className="w-full flex items-center justify-between py-2.5">
             <Link
-              to="/services"
+              to="/capabilities"
               className={`text-sm font-medium ${
                 isServicesActive ? "text-gray-900" : "text-gray-600"
               }`}
             >
-              Services
+              Capabilities
             </Link>
             <button
               type="button"
-              aria-label="Toggle services submenu"
+              aria-label="Toggle capabilities submenu"
               aria-expanded={mobileServicesOpen}
               onClick={() => setMobileServicesOpen((o) => !o)}
               className={isServicesActive ? "text-gray-900" : "text-gray-600"}

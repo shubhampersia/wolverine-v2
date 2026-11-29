@@ -14,7 +14,7 @@ const post: BlogPost = {
   metaDescription:
     "Learn how bend radius, wall thickness and ovality from tube bending affect fit-up and joint integrity in brazed tube assemblies.",
   tldr:
-    "In brazed tube assemblies, the quality of the joint depends on more than brazing temperature and filler material. Bend geometry directly influences fit-up, wall thickness, ovality, gap consistency, and heat distribution around the joint. **[Controlled tube bending](/services)** helps create repeatable geometries that support better brazing results, especially in assemblies where dimensional accuracy and structural reliability are critical.",
+    "In brazed tube assemblies, the quality of the joint depends on more than brazing temperature and filler material. Bend geometry directly influences fit-up, wall thickness, ovality, gap consistency, and heat distribution around the joint.     **[Controlled tube bending](/capabilities)**  helps create repeatable geometries that support better brazing results, especially in assemblies where dimensional accuracy and structural reliability are critical.",
   sections: [
     { type: "heading", text: "Why Bend Geometry Matters in Brazed Assemblies" },
     { type: "paragraph", text: "Brazing joins two metal components using a filler metal that flows between closely fitted surfaces. For the joint to perform consistently, the components need to meet within the required dimensional and clearance ranges." },

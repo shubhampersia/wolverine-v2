@@ -1,5 +1,5 @@
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
-import { BrowserRouter, Route, Routes, useLocation } from "react-router-dom";
+import { BrowserRouter, Navigate, Route, Routes, useLocation, useParams } from "react-router-dom";
 import { Toaster as Sonner } from "@/components/ui/sonner";
 import { Toaster } from "@/components/ui/toaster";
 import { TooltipProvider } from "@/components/ui/tooltip";
@@ -29,6 +29,11 @@ const ScrollToTop = () => {
   return null;
 };
 
+const LegacyServiceDetailRedirect = () => {
+  const { serviceKey } = useParams();
+  return <Navigate to={serviceKey ? `/capabilities/${serviceKey}` : "/capabilities"} replace />;
+};
+
 const App = () => (
   <QueryClientProvider client={queryClient}>
     <TooltipProvider>
@@ -39,8 +44,10 @@ const App = () => (
         <Routes>
           <Route path="/" element={<Index />} />
           <Route path="/about" element={<About />} />
-          <Route path="/services" element={<Services />} />
-          <Route path="/services/:serviceKey" element={<ServiceDetail />} />
+          <Route path="/capabilities" element={<Services />} />
+          <Route path="/capabilities/:serviceKey" element={<ServiceDetail />} />
+          <Route path="/services" element={<Navigate to="/capabilities" replace />} />
+          <Route path="/services/:serviceKey" element={<LegacyServiceDetailRedirect />} />
           <Route path="/industries" element={<Industries />} />
           <Route path="/industries/:industryKey" element={<IndustryDetail />} />
           <Route path="/blogs" element={<Blogs />} />

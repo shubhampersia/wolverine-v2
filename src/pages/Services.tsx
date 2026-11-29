@@ -63,16 +63,16 @@ const Services = () => {
   return (
     <Layout>
 <Helmet>
-  <title>Services | WLVTEC</title>
+  <title>Capabilities | WLVTEC</title>
 
   <meta
     name="description"
-    content="Explore tube bending, welding, fabrication, and tubular assembly services offered by WLVTEC."
+    content="Explore tube bending, welding, fabrication, and tubular assembly capabilities offered by WLVTEC."
   />
 
   <link
     rel="canonical"
-    href="https://wlvtec.com/services"
+    href="https://wlvtec.com/capabilities"
   />
 
   <script type="application/ld+json">{JSON.stringify({
@@ -88,7 +88,7 @@ const Services = () => {
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://wlvtec.com/" },
-    { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://wlvtec.com/services" }
+    { "@type": "ListItem", "position": 2, "name": "Capabilities", "item": "https://wlvtec.com/capabilities" }
   ]
 })}</script>
 </Helmet>

@@ -14,7 +14,7 @@ const post: BlogPost = {
   metaDescription:
     "Find out why bent tubes are ultrasonically cleaned after tube bending, and how it removes contaminants before brazing, coating and final assembly.",
   tldr:
-    "Tube bending can leave behind oils, lubricants, metal particles, and other contaminants that may affect downstream assembly. **[Ultrasonic cleaning](/services)** removes these contaminants from both external surfaces and hard-to-reach internal areas of bent tubes. For OEM components that proceed to brazing, welding, coating, or final assembly, cleaning after tube bending can help improve process consistency and reduce contamination-related issues.",
+    "Tube bending can leave behind oils, lubricants, metal particles, and other contaminants that may affect downstream assembly.     **[Ultrasonic cleaning](/capabilities)** removes these contaminants from both external surfaces and hard-to-reach internal areas of bent tubes. For OEM components that proceed to brazing, welding, coating, or final assembly, cleaning after tube bending can help improve process consistency and reduce contamination-related issues.",
   sections: [
     { type: "heading", text: "Why Cleaning Matters After Tube Bending" },
     { type: "paragraph", text: "Tube bending is a controlled forming operation, but it can introduce or retain contaminants on the component." },

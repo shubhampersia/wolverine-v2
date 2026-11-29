@@ -14,7 +14,7 @@ const post: BlogPost = {
   metaDescription:
     "See how manufacturing partners with integrated inventory and logistics and supply chain management help OEMs cut handoffs and reduce lead times.",
   tldr:
-    "OEM lead times are influenced by more than manufacturing capacity. Material availability, inventory planning, supplier coordination, production scheduling, and delivery all affect how quickly components reach the assembly line. Manufacturing partners with **[integrated inventory and logistics capabilities](/services)** can reduce these delays by taking greater ownership of the supply chain, helping OEMs maintain production continuity while reducing the burden of managing multiple suppliers.",
+    "OEM lead times are influenced by more than manufacturing capacity. Material availability, inventory planning, supplier coordination, production scheduling, and delivery all affect how quickly components reach the assembly line. Manufacturing partners with     **[integrated inventory and logistics capabilities](/capabilities)** can reduce these delays by taking greater ownership of the supply chain, helping OEMs maintain production continuity while reducing the burden of managing multiple suppliers.",
   sections: [
     { type: "heading", text: "Why Manufacturing Alone Does Not Determine Lead Time" },
     { type: "paragraph", text: "For OEMs, a component may pass through several stages before reaching the production line: raw material sourcing, machining or forming, secondary operations, inspection, assembly, storage, and transportation." },

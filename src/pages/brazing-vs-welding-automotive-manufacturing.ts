@@ -21,7 +21,7 @@ const post: BlogPost = {
     { type: "paragraph", text: "Brazing uses a filler metal with a melting point below that of the base materials. The components are heated to the required brazing temperature, allowing the filler metal to flow into the joint and create the connection." },
     { type: "paragraph", text: "The fundamental difference is therefore how the joint is formed. Welding typically involves the base materials directly, while brazing relies on filler metal and controlled joint clearance." },
     { type: "heading", text: "Brazing vs Welding: What Changes for Automotive Applications?" },
-    { type: "paragraph", text: "The choice between **[brazing vs welding](/services)** is rarely about which process is universally stronger. It is about which process provides the right combination of performance, dimensional control, materials compatibility, and production efficiency." },
+    { type: "paragraph", text: "The choice between     **[brazing vs welding](/capabilities)** is rarely about which process is universally stronger. It is about which process provides the right combination of performance, dimensional control, materials compatibility, and production efficiency." },
     { type: "heading", text: "1. Heat Input" },
     { type: "paragraph", text: "Welding can generate high localized temperatures at the joint. This can introduce heat-affected zones and, depending on the material and process, distortion or changes in material properties." },
     { type: "paragraph", text: "Brazing generally operates below the melting temperature of the base materials. This can make it suitable for assemblies where minimizing distortion or protecting certain material characteristics is important." },

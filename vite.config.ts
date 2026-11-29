@@ -1,6 +1,7 @@
 import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react-swc";
 import path from "path";
+import fs from "fs";
 import { componentTagger } from "lovable-tagger";
 
 // Route data is imported straight from the app's own data files so the
@@ -14,6 +15,7 @@ import { industries } from "./src/data/industries";
 const staticRoutes = [
   "/",
   "/about",
+  "/capabilities",
   "/services",
   "/industries",
   "/blogs",
@@ -27,8 +29,18 @@ const staticRoutes = [
 // back to the generic <meta name="description"> in index.html, which reads as
 // a missing or duplicated description across every detail page.
 const blogRoutes = blogs.map((post) => `/blogs/${post.key}`);
-const serviceRoutes = services.map((service) => `/services/${service.key}`);
+const serviceRoutes = services.map((service) => `/capabilities/${service.key}`);
 const industryRoutes = industries.map((industry) => `/industries/${industry.key}`);
+
+const chromeExecutableCandidates = [
+  process.env.PUPPETEER_EXECUTABLE_PATH,
+  "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+  "C:\\Program Files (x86)\\Google\\Chrome\\Application\\chrome.exe",
+  `${process.env.LOCALAPPDATA ?? ""}\\Google\\Chrome\\Application\\chrome.exe`,
+];
+const chromeExecutablePath = chromeExecutableCandidates.find(
+  (candidate): candidate is string => Boolean(candidate && fs.existsSync(candidate)),
+);
 
 const prerenderRoutes = [
   ...staticRoutes,
@@ -61,6 +73,12 @@ export default defineConfig(async ({ mode }) => ({
                 // couple of parallel tabs to keep build times reasonable.
                 maxConcurrentRoutes: 4,
                 renderAfterTime: 500,
+                launchOptions: chromeExecutablePath
+                  ? {
+                      executablePath: chromeExecutablePath,
+                      args: ["--no-sandbox", "--disable-gpu"],
+                    }
+                  : undefined,
               }),
             }),
           ]

@@ -8,7 +8,7 @@ import { services, serviceContent, type ServiceKey } from "@/data/services";
 const ServiceDetail = () => {
   const { serviceKey } = useParams();
   if (!serviceKey || !Object.prototype.hasOwnProperty.call(serviceContent, serviceKey)) {
-    return <Navigate to="/services" replace />;
+    return <Navigate to="/capabilities" replace />;
   }
 
   const data = serviceContent[serviceKey as ServiceKey];
@@ -21,7 +21,7 @@ const ServiceDetail = () => {
           name="description"
           content={data.description}
         />
-        <link rel="canonical" href={`https://wlvtec.com/services/${data.key}`} />
+        <link rel="canonical" href={`https://wlvtec.com/capabilities/${data.key}`} />
         <script type="application/ld+json">{JSON.stringify({
           "@context": "https://schema.org",
           "@type": "Service",
@@ -35,7 +35,7 @@ const ServiceDetail = () => {
         <div className="max-w-7xl mx-auto px-6">
           <FadeIn>
             <div className="numbered-label mb-6">
-              <span className="num">01</span> Service Detail
+              <span className="num">01</span> Capability Detail
             </div>
             <div className="grid gap-10 lg:grid-cols-2 items-center">
               <div>
@@ -44,8 +44,8 @@ const ServiceDetail = () => {
                   {data.description}
                 </p>
                 <div className="flex flex-wrap gap-3 items-center">
-                  <Link to="/services" className="text-sm font-medium text-primary hover:text-primary/80">
-                    ← Back to all services
+                  <Link to="/capabilities" className="text-sm font-medium text-primary hover:text-primary/80">
+                    ← Back to all capabilities
                   </Link>
                   <Link
                     to="/contact"
@@ -82,12 +82,12 @@ const ServiceDetail = () => {
 
             <FadeIn>
               <div className="rounded-3xl border border-secondary-foreground/10 p-6 bg-background/70">
-                <h3 className="font-semibold mb-4">Other Services</h3>
+                <h3 className="font-semibold mb-4">Other Capabilities</h3>
                 <div className="space-y-3">
                   {services.map((service) => (
                     <Link
                       key={service.key}
-                      to={`/services/${service.key}`}
+                      to={`/capabilities/${service.key}`}
                       className={`block rounded-2xl p-4 transition border ${
                         service.key === data.key
                           ? "border-primary/30 bg-primary/10 text-primary"
