@@ -17,6 +17,8 @@ import ThankYou from "./pages/ThankYou.tsx";
 import PrivacyPolicy from "./pages/PrivacyPolicy.tsx";
 import AutomotiveComponentManufacturers from "./pages/AutomotiveComponentManufacturers.tsx";
 import AutoPartsManufacturersIndia from "./pages/AutoPartsManufacturersIndia.tsx";
+import PrecisionMachiningServices from "./pages/PrecisionMachiningServices.tsx";
+import TubeBendingEndForming from "./pages/TubeBendingEndForming.tsx";
 import NotFound from "./pages/NotFound.tsx";
 
 const queryClient = new QueryClient();
@@ -62,6 +64,14 @@ const App = () => (
           <Route
             path="/auto-parts-manufacturers-india"
             element={<AutoPartsManufacturersIndia />}
+          />
+          <Route
+            path="/precision-machining-services"
+            element={<PrecisionMachiningServices />}
+          />
+          <Route
+            path="/tube-bending-end-forming-services"
+            element={<TubeBendingEndForming />}
           />
           <Route path="*" element={<NotFound />} />
         </Routes>

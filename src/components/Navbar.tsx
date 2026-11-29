@@ -6,6 +6,8 @@ import logo from "@/assets/wolverine-logo.jpg";
 const manufacturerLinks = [
   { label: "Automotive Component Manufacturers", path: "/automotive-component-manufacturers" },
   { label: "Auto Parts Manufacturers", path: "/auto-parts-manufacturers-india" },
+  { label: "Precision Machining Services", path: "/precision-machining-services" },
+  { label: "Tube Bending & End Forming Services", path: "/tube-bending-end-forming-services" },
 ];
 
 const navLinks = [
