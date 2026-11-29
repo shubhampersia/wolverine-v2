@@ -13,7 +13,8 @@ export type BlogSection =
       intro?: string;
       items: { title: string; desc: string }[];
     }
-  | { type: "bulletList"; heading?: string; items: string[] };
+  | { type: "bulletList"; heading?: string; items: string[] }
+  | { type: "table"; headers: string[]; rows: string[][] };
 
 export interface BlogPost {
   key: string; // used in the URL: /blog/:key

@@ -1611,6 +1611,55 @@ const LocalisationSplitSection = ({
                 );
               }
 
+              if (section.type === "table") {
+                return (
+                  <div
+                    key={`localisation-table-${index}`}
+                    className="overflow-x-auto rounded-2xl border border-border bg-muted/10 shadow-sm"
+                  >
+                    <table className="w-full min-w-[560px] border-collapse">
+                      <thead>
+                        <tr className="border-b border-border bg-primary/[0.055]">
+                          {section.headers.map((header: string) => (
+                            <th
+                              key={header}
+                              className="px-6 py-5 text-left text-sm font-bold text-foreground"
+                            >
+                              {header}
+                            </th>
+                          ))}
+                        </tr>
+                      </thead>
+                      <tbody>
+                        {section.rows.map((row: string[], rowIndex: number) => (
+                          <tr
+                            key={`${row[0]}-${rowIndex}`}
+                            className={
+                              rowIndex < section.rows.length - 1
+                                ? "border-b border-border"
+                                : ""
+                            }
+                          >
+                            {row.map((cell: string, cellIndex: number) => (
+                              <td
+                                key={cellIndex}
+                                className={`px-6 py-5 align-top ${
+                                  cellIndex === 0
+                                    ? "font-bold text-foreground"
+                                    : "text-muted-foreground"
+                                }`}
+                              >
+                                {cell}
+                              </td>
+                            ))}
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                );
+              }
+
               if (section.type === "bulletList") {
                 return (
                   <div key={`localisation-bullets-${index}`} className="pt-1">
@@ -1848,6 +1897,10 @@ const BlogDetail = () => {
     "brazing-vs-welding-automotive-manufacturing",
     "manufacturing-partners-inventory-supply-chain-reduce-oem-lead-times",
     "ultrasonic-cleaning-bent-tubes-before-assembly",
+    "tube-bending-vs-pipe-bending-automotive-applications",
+    "what-oems-expect-from-tier-1-automotive-suppliers-india",
+    "metal-surface-treatment-automotive-components",
+    "sheet-metal-fabrication-automotive-assemblies",
   ].includes(data?.key ?? "");
   const [relatedPage, setRelatedPage] = useState(0);
 

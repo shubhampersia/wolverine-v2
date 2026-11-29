@@ -30,6 +30,10 @@ import brazingTubeBendingAssembliesBendGeometryJointIntegrity from "./brazing-tu
 import brazingVsWeldingAutomotiveManufacturing from "./brazing-vs-welding-automotive-manufacturing";
 import manufacturingPartnersInventorySupplyChainReduceOemLeadTimes from "./manufacturing-partners-inventory-supply-chain-reduce-oem-lead-times";
 import ultrasonicCleaningBentTubesBeforeAssembly from "./ultrasonic-cleaning-bent-tubes-before-assembly";
+import tubeBendingVsPipeBendingAutomotiveApplications from "./tube-bending-vs-pipe-bending-automotive-applications";
+import whatOemsExpectFromTier1AutomotiveSuppliersIndia from "./what-oems-expect-from-tier-1-automotive-suppliers-india";
+import metalSurfaceTreatmentAutomotiveComponents from "./metal-surface-treatment-automotive-components";
+import sheetMetalFabricationAutomotiveAssemblies from "./sheet-metal-fabrication-automotive-assemblies";
 
 import type { BlogPost, BlogSection } from "./types";
 
@@ -48,6 +52,10 @@ export const blogs: BlogPost[] = [
   brazingVsWeldingAutomotiveManufacturing,
   manufacturingPartnersInventorySupplyChainReduceOemLeadTimes,
   ultrasonicCleaningBentTubesBeforeAssembly,
+  tubeBendingVsPipeBendingAutomotiveApplications,
+  whatOemsExpectFromTier1AutomotiveSuppliersIndia,
+  metalSurfaceTreatmentAutomotiveComponents,
+  sheetMetalFabricationAutomotiveAssemblies,
 ];
 
 export const getBlogByKey = (key: string) => blogs.find((b) => b.key === key);

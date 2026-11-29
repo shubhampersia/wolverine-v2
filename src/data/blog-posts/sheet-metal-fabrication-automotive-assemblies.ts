@@ -1,0 +1,71 @@
+import type { BlogPost } from "./types";
+
+const post: BlogPost = {
+  key: "sheet-metal-fabrication-automotive-assemblies",
+  title: "Sheet Metal Fabrication for Automotive Assemblies: Processes, Materials and Quality Checks",
+  author: "Rajashree Raja",
+  date: "2026-10-28",
+  readTime: "4 min read",
+  category: "Manufacturing",
+  targetKeyword: "sheet metal fabrication",
+  metaTitle: "Sheet Metal Fabrication for Automotive Assemblies: Processes & QC",
+  metaDescription: "Learn about sheet metal fabrication for automotive assemblies: cutting, bending, stamping, welding, materials and key quality checks.",
+  tldr: "Sheet metal fabrication is essential to manufacturing automotive structures, brackets, enclosures and supporting assemblies. Processes such as cutting, bending, stamping and welding transform flat metal sheets into components that meet specific dimensional and structural requirements. Material selection, fabrication accuracy and quality inspections directly influence component performance, fitment and durability. For automotive OEMs, choosing capable fabrication partners and implementing consistent quality checks are important for maintaining production efficiency and reliable assembly outcomes.",
+  sections: [
+    { type: "heading", text: "Understanding Sheet Metal Fabrication in Automotive Manufacturing" },
+    { type: "paragraph", text: "Automotive assemblies involve numerous sheet metal components that must fit together accurately and withstand mechanical stress, vibration and environmental exposure." },
+    { type: "paragraph", text: "Sheet metal fabrication involves cutting, forming and joining metal sheets to manufacture components with specific shapes, dimensions and functional properties." },
+    { type: "paragraph", text: "From chassis brackets and mounting plates to structural panels and protective enclosures, fabricated components serve a wide range of automotive applications." },
+    { type: "paragraph", text: "Working with experienced sheet metal fabrication companies helps OEMs access the necessary machinery, technical expertise and production capabilities to meet these requirements." },
+    { type: "heading", text: "1. Common Sheet Metal Fabrication Processes" },
+    { type: "paragraph", text: "Different fabrication processes are selected based on component geometry, material thickness, production volume and required tolerances." },
+    { type: "heading", text: "Laser Cutting and Shearing" },
+    { type: "paragraph", text: "Laser cutting uses a focused laser beam to cut sheet metal into precise shapes. It is suitable for complex profiles, intricate designs and components requiring accurate dimensions." },
+    { type: "paragraph", text: "Shearing uses mechanical force to produce straight cuts in sheet metal. It is commonly used for simpler profiles and repetitive cutting requirements." },
+    { type: "heading", text: "Sheet Metal Bending" },
+    { type: "paragraph", text: "Bending involves applying force to a metal sheet to create specific angles, profiles and geometries without separating the material." },
+    { type: "paragraph", text: "Press brakes and specialised forming equipment help produce brackets, channels, mounting plates and other automotive components." },
+    { type: "heading", text: "Stamping and Forming" },
+    { type: "paragraph", text: "Stamping uses dies and presses to produce components through operations such as punching, blanking and drawing." },
+    { type: "paragraph", text: "It is particularly useful for high-volume automotive production, where repeatability and production efficiency are important." },
+    { type: "heading", text: "Welding and Assembly" },
+    { type: "paragraph", text: "Welding joins individual fabricated components to create larger assemblies. Depending on the material and application, processes such as MIG, TIG and resistance spot welding may be used. For tubular sub-assemblies, the choice often comes down to [brazing vs welding](/blogs/brazing-vs-welding-automotive-manufacturing)." },
+    { type: "paragraph", text: "Integrated fabrication and welding services help manufacturers coordinate component forming, joining and assembly while reducing production handoffs." },
+    { type: "heading", text: "2. Materials Used in Automotive Sheet Metal Fabrication" },
+    { type: "paragraph", text: "Material selection influences component strength, weight, formability, corrosion resistance and overall manufacturing cost." },
+    { type: "table", headers: ["Material", "Key Characteristics", "Common Applications"], rows: [
+        ["Mild Steel", "Good formability, weldability and cost efficiency", "Brackets, supports and mounting structures"],
+        ["Stainless Steel", "Corrosion resistance and durability", "Exhaust components and protective assemblies"],
+        ["Aluminium", "Lightweight and corrosion resistant", "Structural panels and lightweight enclosures"],
+        ["High-Strength Steel", "High strength with potential for reduced material thickness", "Structural and safety-related components"]
+    ] },
+    { type: "paragraph", text: "The appropriate material depends on the component's functional requirements, operating environment and engineering specifications." },
+    { type: "heading", text: "3. Quality Checks in Automotive Fabrication" },
+    { type: "paragraph", text: "Fabrication quality directly affects component fitment, assembly efficiency and long-term performance. OEMs therefore require consistent inspection throughout the manufacturing process." },
+    { type: "bulletList", heading: "Important quality checks include:", items: [
+      "Dimensional Inspection: Verifies component dimensions, hole positions, bend angles and tolerances against engineering drawings.",
+      "Weld Quality Inspection: Checks weld consistency, penetration, joint integrity and visible defects. Additional testing may be required depending on the application.",
+      "Material Verification: Confirms material grades, thickness and relevant certification requirements.",
+      "Surface Inspection: Identifies scratches, cracks, burrs, distortion and other surface imperfections.",
+      "Assembly Fitment Checks: Ensures that fabricated components align correctly with mating parts and meet assembly requirements."
+    ] },
+    { type: "paragraph", text: "Documented inspection procedures and traceability records help manufacturers maintain consistent quality across production batches." },
+    { type: "heading", text: "4. What Should OEMs Look for in a Fabrication Partner?" },
+    { type: "paragraph", text: "Selecting a fabrication supplier requires evaluating more than machinery and production capacity." },
+    { type: "bulletList", heading: "OEMs should consider:", items: [
+      "Experience with automotive-grade materials and components.",
+      "Availability of cutting, bending, forming and welding equipment.",
+      "Ability to maintain specified dimensional tolerances.",
+      "Quality management systems and inspection capabilities.",
+      "Production capacity and delivery reliability.",
+      "Engineering support and design-for-manufacturability expertise."
+    ] },
+    { type: "paragraph", text: "Reliable industrial welding solutions are particularly important when fabricated assemblies must withstand repeated loading, vibration and demanding operating conditions." },
+    { type: "heading", text: "Building Reliable Automotive Assemblies" },
+    { type: "paragraph", text: "Sheet metal fabrication involves multiple interconnected processes, each contributing to the accuracy, strength and functionality of automotive assemblies." },
+    { type: "paragraph", text: "For OEMs, working with capable manufacturing partners helps ensure that material selection, fabrication methods, welding and quality inspections align with engineering requirements. This control has to run through every stage, [from drawing to dispatch](/blogs/automotive-component-manufacturers-drawing-to-dispatch)." },
+    { type: "paragraph", text: "A well-controlled fabrication process reduces rework, improves assembly fitment and supports consistent production quality across automotive manufacturing programmes." },
+  ],
+};
+
+export default post;

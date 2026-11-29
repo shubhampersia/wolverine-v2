@@ -25,6 +25,10 @@ const blogImages: Record<string, string> = {
   "brazing-vs-welding-automotive-manufacturing": "/blog 10.png",
   "manufacturing-partners-inventory-supply-chain-reduce-oem-lead-times": "/blog 11.png",
   "ultrasonic-cleaning-bent-tubes-before-assembly": "/blog 12.png",
+  "tube-bending-vs-pipe-bending-automotive-applications": "/blog 12.png",
+  "what-oems-expect-from-tier-1-automotive-suppliers-india": "/blog 12.png",
+  "metal-surface-treatment-automotive-components": "/blog 12.png",
+  "sheet-metal-fabrication-automotive-assemblies": "/blog 12.png",
 };
 
 const Blogs = () => {
