@@ -8,8 +8,6 @@ import { componentTagger } from "lovable-tagger";
 // prerender list can never drift out of sync with the site. Adding a new
 // blog post, service or industry automatically adds its prerendered page.
 import { blogs } from "./src/data/blog-posts";
-import { services } from "./src/data/services";
-import { industries } from "./src/data/industries";
 
 // Static routes that aren't driven by a data file.
 const staticRoutes = [
@@ -25,12 +23,9 @@ const staticRoutes = [
   "/auto-parts-manufacturers-india",
 ];
 
-// Detail routes. Without these, crawlers that don't execute JavaScript fall
-// back to the generic <meta name="description"> in index.html, which reads as
-// a missing or duplicated description across every detail page.
+// Blog detail routes. Capability and industry detail pages are intentionally
+// not routed or prerendered (their thumbnails are not linked).
 const blogRoutes = blogs.map((post) => `/blogs/${post.key}`);
-const serviceRoutes = services.map((service) => `/capabilities/${service.key}`);
-const industryRoutes = industries.map((industry) => `/industries/${industry.key}`);
 
 const chromeExecutableCandidates = [
   process.env.PUPPETEER_EXECUTABLE_PATH,
@@ -45,8 +40,6 @@ const chromeExecutablePath = chromeExecutableCandidates.find(
 const prerenderRoutes = [
   ...staticRoutes,
   ...blogRoutes,
-  ...serviceRoutes,
-  ...industryRoutes,
 ];
 
 // https://vitejs.dev/config/
@@ -69,7 +62,7 @@ export default defineConfig(async ({ mode }) => ({
             (await import("@prerenderer/rollup-plugin")).default({
               routes: prerenderRoutes,
               renderer: new (await import("@prerenderer/renderer-puppeteer")).default({
-                // Prerendering ~40 routes instead of 9, so give Puppeteer a
+                // Prerendering ~30 routes instead of 9, so give Puppeteer a
                 // couple of parallel tabs to keep build times reasonable.
                 maxConcurrentRoutes: 4,
                 renderAfterTime: 500,

@@ -1,5 +1,5 @@
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
-import { BrowserRouter, Navigate, Route, Routes, useLocation, useParams } from "react-router-dom";
+import { BrowserRouter, Navigate, Route, Routes, useLocation } from "react-router-dom";
 import { Toaster as Sonner } from "@/components/ui/sonner";
 import { Toaster } from "@/components/ui/toaster";
 import { TooltipProvider } from "@/components/ui/tooltip";
@@ -8,8 +8,6 @@ import Index from "./pages/Index.tsx";
 import About from "./pages/About.tsx";
 import Services from "./pages/Services.tsx";
 import Industries from "./pages/Industries.tsx";
-import ServiceDetail from "./pages/ServiceDetail.tsx";
-import IndustryDetail from "./pages/IndustryDetail.tsx";
 import Blogs from "./pages/Blogs.tsx";
 import BlogDetail from "./pages/BlogDetail.tsx";
 import Contact from "./pages/Contact.tsx";
@@ -31,11 +29,6 @@ const ScrollToTop = () => {
   return null;
 };
 
-const LegacyServiceDetailRedirect = () => {
-  const { serviceKey } = useParams();
-  return <Navigate to={serviceKey ? `/capabilities/${serviceKey}` : "/capabilities"} replace />;
-};
-
 const App = () => (
   <QueryClientProvider client={queryClient}>
     <TooltipProvider>
@@ -47,11 +40,9 @@ const App = () => (
           <Route path="/" element={<Index />} />
           <Route path="/about" element={<About />} />
           <Route path="/capabilities" element={<Services />} />
-          <Route path="/capabilities/:serviceKey" element={<ServiceDetail />} />
           <Route path="/services" element={<Navigate to="/capabilities" replace />} />
-          <Route path="/services/:serviceKey" element={<LegacyServiceDetailRedirect />} />
+          <Route path="/services/:serviceKey" element={<Navigate to="/capabilities" replace />} />
           <Route path="/industries" element={<Industries />} />
-          <Route path="/industries/:industryKey" element={<IndustryDetail />} />
           <Route path="/blogs" element={<Blogs />} />
           <Route path="/blogs/:blogKey" element={<BlogDetail />} />
           <Route path="/contact" element={<Contact />} />
